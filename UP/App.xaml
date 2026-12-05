@@ -6,12 +6,12 @@
     <Application.Resources>
 
         <SolidColorBrush x:Key="MainBrush" Color="#FFFFFF"/>
-        <SolidColorBrush x:Key="SecondBrush" Color="#F5DEB3"/>
-        <SolidColorBrush x:Key="AccentBrush" Color="#DEB887"/>
+        <SolidColorBrush x:Key="SecondBrush" Color="#DAA520"/>
+        <SolidColorBrush x:Key="AccentBrush" Color="#B8860B"/>
 
         <Style x:Key="WindowStyle" TargetType="Window">
-            <Setter Property="FontFamily" Value="Arial"/>
-            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontFamily" Value="Calibri"/>
+            <Setter Property="FontSize" Value="15"/>
             <Setter Property="Background" Value="{StaticResource MainBrush}"/>
         </Style>
 
@@ -49,5 +49,6 @@
             <Setter Property="Padding" Value="4"/>
             <Setter Property="Margin" Value="4"/>
         </Style>
+
     </Application.Resources>
 </Application>
