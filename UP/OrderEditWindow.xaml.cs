@@ -33,9 +33,10 @@ namespace UP
     {
         private readonly int? orderId;
         private readonly ObservableCollection<OrderItemRow> items = new ObservableCollection<OrderItemRow>();
-        public OrderEditWindow()
+        public OrderEditWindow(int? orderId)
         {
             InitializeComponent();
+            this.orderId = orderId;
             ItemsList.ItemsSource = items;
             LoadLists();
 
