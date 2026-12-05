@@ -55,8 +55,7 @@ namespace UP
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Не удалось подключиться к базе данных. Проверьте, что SQL Server запущен " +
-                                        "и в App.config указана правильная строка подключения «StroyMaterialsEntities».\n\n" + ex.Message, "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show("Не удалось подключиться к базе данных.\n\n" + ex.Message, "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
 
@@ -73,5 +72,4 @@ namespace UP
             Close();
         }
     }
-
 }
