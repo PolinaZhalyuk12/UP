@@ -36,4 +36,5 @@
                 Background="{StaticResource SecondBrush}" Margin="0"/>
         </StackPanel>
     </Grid>
+   
 </Window>
