@@ -7,7 +7,7 @@
         mc:Ignorable="d"
             Style="{StaticResource WindowStyle}"
     Icon="Images/icon.ico"
-    Title="ВелосипедДрайв — Товар"
+    Title="Игрушки — Товар"
     Height="700" Width="720" MinHeight="600"
     WindowStartupLocation="CenterOwner">
     <Grid>
