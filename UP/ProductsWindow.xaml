@@ -5,7 +5,11 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:UP"
         mc:Ignorable="d"
-        Title="ProductsWindow" Height="450" Width="800">
+        Title="ВелосипедДрайв — Список товаров"
+        Style="{StaticResource WindowStyle}"
+        Icon="Images/icon.ico"
+        Height="720" Width="1050" MinWidth="900" MinHeight="500"
+        WindowStartupLocation="CenterScreen">
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>

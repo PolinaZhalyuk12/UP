@@ -5,7 +5,11 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:UP"
         mc:Ignorable="d"
-        Title="OrdersWindow" Height="450" Width="800">
+        Style="{StaticResource WindowStyle}"
+        Icon="Images/icon.ico"
+        Title="ВелосипедДрайв — Заказы"
+        Height="650" Width="950" MinWidth="800"
+        WindowStartupLocation="CenterOwner">
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>

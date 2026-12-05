@@ -5,7 +5,11 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:UP"
         mc:Ignorable="d"
-        Title="LoginWindow" Height="450" Width="800">
+        Title="ВелосипедДрайв — Вход в систему"
+        Style="{StaticResource WindowStyle}"
+        Icon="Images/icon.ico"
+        Height="520" Width="440" ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen">
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
