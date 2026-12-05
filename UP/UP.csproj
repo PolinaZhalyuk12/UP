@@ -161,6 +161,19 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <Resource Include="images\icon.ico" />
+    <Resource Include="images\icon.png" />
+    <Resource Include="images\picture.png" />
+    <Resource Include="images\products\1.jpg" />
+    <Resource Include="images\products\10.jpg" />
+    <Resource Include="images\products\2.jpg" />
+    <Resource Include="images\products\3.jpg" />
+    <Resource Include="images\products\4.jpg" />
+    <Resource Include="images\products\5.jpg" />
+    <Resource Include="images\products\6.jpg" />
+    <Resource Include="images\products\7.jpg" />
+    <Resource Include="images\products\8.jpg" />
+    <Resource Include="images\products\9.jpg" />
     <Content Include="Model1.Context.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
       <LastGenOutput>Model1.Context.cs</LastGenOutput>
