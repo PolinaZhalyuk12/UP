@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:UP"
         mc:Ignorable="d"
                 Style="{StaticResource WindowStyle}"
-        Icon="Images/icon.ico"
+        Icon="Images/icon_1.ico"
         Title="Строительные материалы — Заказы"
         Height="650" Width="950" MinWidth="800"
         WindowStartupLocation="CenterOwner">

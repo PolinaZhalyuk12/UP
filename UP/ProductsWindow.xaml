@@ -7,7 +7,7 @@
         mc:Ignorable="d"
                 Title="Строительные материалы — Список товаров"
         Style="{StaticResource WindowStyle}"
-        Icon="Images/icon.ico"
+        Icon="Images/icon_1.ico"
         Height="720" Width="1050" MinWidth="900" MinHeight="500"
         WindowStartupLocation="CenterScreen">
     <Grid>
