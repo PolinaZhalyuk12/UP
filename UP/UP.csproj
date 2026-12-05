@@ -162,6 +162,19 @@
     <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
   </ItemGroup>
   <ItemGroup>
+    <Resource Include="Images\icon.ico" />
+    <Resource Include="Images\icon.png" />
+    <Resource Include="Images\picture.png" />
+    <Resource Include="Images\products\1.jpg" />
+    <Resource Include="Images\products\10.jpg" />
+    <Resource Include="Images\products\2.jpg" />
+    <Resource Include="Images\products\3.jpg" />
+    <Resource Include="Images\products\4.jpg" />
+    <Resource Include="Images\products\5.jpg" />
+    <Resource Include="Images\products\6.jpg" />
+    <Resource Include="Images\products\7.jpg" />
+    <Resource Include="Images\products\8.jpg" />
+    <Resource Include="Images\products\9.jpg" />
     <Content Include="Model1.Context.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
       <DependentUpon>Model1.edmx</DependentUpon>
