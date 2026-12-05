@@ -74,6 +74,8 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Model1.tt</DependentUpon>
     </Compile>
+    <Compile Include="Models\OrderParticial.cs" />
+    <Compile Include="Models\ProductParticial.cs" />
     <Compile Include="OrderItems.cs">
       <DependentUpon>Model1.tt</DependentUpon>
     </Compile>
