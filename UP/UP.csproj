@@ -178,39 +178,39 @@
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Images\icon.png" />
-    <EmbeddedResource Include="Images\picture.png">
+    <Resource Include="Images\picture.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\products\2G3280.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Images\products\2G3280.jpg">
+    </Resource>
+    <Resource Include="Images\products\3L7RCZ.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Images\products\3L7RCZ.jpg">
+    </Resource>
+    <Resource Include="Images\products\3XBOTN.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Images\products\3XBOTN.jpg">
+    </Resource>
+    <Resource Include="Images\products\BPV4MM.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Images\products\BPV4MM.jpg">
+    </Resource>
+    <Resource Include="Images\products\F895RB.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Images\products\F895RB.jpg">
+    </Resource>
+    <Resource Include="Images\products\JVL42J.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Images\products\JVL42J.jpg">
+    </Resource>
+    <Resource Include="Images\products\MIO8YV.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Images\products\MIO8YV.jpg">
+    </Resource>
+    <Resource Include="Images\products\PMEZMH.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Images\products\PMEZMH.jpg">
+    </Resource>
+    <Resource Include="Images\products\S72AM3.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Images\products\S72AM3.jpg">
+    </Resource>
+    <Resource Include="Images\products\UER2QD.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Images\products\UER2QD.jpg">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </EmbeddedResource>
+    </Resource>
     <Resource Include="Images\icon_1.ico" />
     <Resource Include="icon_1.ico" />
     <Content Include="Model1.Context.tt">

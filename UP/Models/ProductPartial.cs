@@ -78,7 +78,7 @@ namespace UP
             var image = new BitmapImage();
             image.BeginInit();
             image.CacheOption = BitmapCacheOption.OnLoad;
-            image.UriSource = new Uri(fullPath);
+            image.UriSource = new Uri(fullPath, UriKind.Absolute);
             image.EndInit();
             image.Freeze();
             return image;
