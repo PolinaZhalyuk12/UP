@@ -8,6 +8,6 @@ namespace UP
 {
     internal class Core
     {
-        public static ToyWorldEntities Context = new ToyWorldEntities();
+        public static StroyMaterialsEntities1 Context = new StroyMaterialsEntities1();
     }
 }

@@ -1,8 +1,10 @@
 ﻿using System;
 using System.IO;
+using System.Linq;
 using System.Windows;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
+using UP;
 
 namespace UP
 {
@@ -32,24 +34,7 @@ namespace UP
 
         public Visibility DeleteVisibility => App.IsAdmin ? Visibility.Visible : Visibility.Collapsed;
 
-        // Свойство для привязки в XAML. Всегда возвращает картинку или заглушку.
-        public BitmapImage PhotoImage
-        {
-            get
-            {
-                // 1. Пытаемся загрузить картинку по пути из БД
-                var img = LoadImage(this.Photo);
-
-                // 2. Если не получилось (файла нет или путь битый) — грузим заглушку
-                if (img == null)
-                {
-                    img = LoadImage(PlaceholderPath);
-                }
-
-                // 3. Если даже заглушки нет (что маловероятно) — возвращаем null (будет пустой квадрат)
-                return img;
-            }
-        }
+        public BitmapImage PhotoImage => LoadImage(this.Photo);
 
         public Brush RowBackground
         {
@@ -59,13 +44,14 @@ namespace UP
                 {
                     return Brushes.LightBlue;
                 }
-                if (this.Discount > 17)
+                if (this.Discount > 12)
                 {
-                    return (Brush)new BrushConverter().ConvertFrom("#FFDEAD");
+                    return (Brush)new BrushConverter().ConvertFrom("#F4A460");
                 }
                 return Brushes.White;
             }
         }
+
 
         public const string PlaceholderPath = "Images/picture.png";
         public const string ProductsFolder = "Images/products";
@@ -73,61 +59,26 @@ namespace UP
         private const double MaxPhotoWidth = 300;
         private const double MaxPhotoHeight = 200;
 
-        // Возвращает полный путь к файлу на диске (в папке bin\Debug)
         public static string GetFullPath(string relativePath)
         {
-            if (string.IsNullOrWhiteSpace(relativePath)) return string.Empty;
-
-            // Заменяем прямые слеши на обратные для Windows и убираем лишние в начале
-            relativePath = relativePath.Replace('/', '\\').TrimStart('\\');
-
-            // Собираем путь: bin\Debug\ + Images\products\2G3280.jpg
             return Path.Combine(AppDomain.CurrentDomain.BaseDirectory, relativePath);
         }
 
         public static BitmapImage LoadImage(string relativePath)
         {
-            // 1. Очищаем путь от невидимых пробелов
-            if (relativePath != null)
+            string fullPath = GetFullPath(PlaceholderPath);
+            if (!string.IsNullOrWhiteSpace(relativePath) && File.Exists(GetFullPath(relativePath)))
             {
-                relativePath = relativePath.Trim();
+                fullPath = GetFullPath(relativePath);
             }
 
-            // 2. Если путь пустой — сразу выходим (заглушку подставит свойство PhotoImage)
-            if (string.IsNullOrWhiteSpace(relativePath))
-            {
-                return null;
-            }
-
-            string fullPath = GetFullPath(relativePath);
-
-            // 3. Если файла физически нет — возвращаем null
-            if (!File.Exists(fullPath))
-            {
-                System.Diagnostics.Debug.WriteLine($"Файл не найден: {fullPath}");
-                return null;
-            }
-
-            try
-            {
-                var image = new BitmapImage();
-                image.BeginInit();
-
-                // 4. КРИТИЧЕСКИ ВАЖНО: отключаем кэширование WPF
-                image.CreateOptions = BitmapCreateOptions.IgnoreImageCache;
-
-                image.UriSource = new Uri(fullPath, UriKind.Absolute);
-                image.CacheOption = BitmapCacheOption.OnLoad;
-                image.EndInit();
-                image.Freeze();
-                return image;
-            }
-            catch (Exception ex)
-            {
-                // Если картинка повреждена или не читается
-                System.Diagnostics.Debug.WriteLine($"Ошибка загрузки {relativePath}: {ex.Message}");
-                return null;
-            }
+            var image = new BitmapImage();
+            image.BeginInit();
+            image.CacheOption = BitmapCacheOption.OnLoad;
+            image.UriSource = new Uri(fullPath);
+            image.EndInit();
+            image.Freeze();
+            return image;
         }
 
         public static string SavePhoto(string sourceFile)
@@ -177,8 +128,8 @@ namespace UP
             }
             catch (IOException)
             {
-                // Игнорируем ошибку, если файл занят
             }
         }
     }
 }
+
