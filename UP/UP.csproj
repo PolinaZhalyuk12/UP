@@ -179,7 +179,7 @@
   <ItemGroup>
     <Resource Include="Images\icon.png" />
     <EmbeddedResource Include="Images\picture.png">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </EmbeddedResource>
     <EmbeddedResource Include="Images\products\2G3280.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
