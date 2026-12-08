@@ -4,18 +4,18 @@
   <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
-      <Diagram DiagramId="cb862adb791745d6a1adceeccd56a8e1" Name="Diagram1">
+      <Diagram DiagramId="cb862adb791745d6a1adceeccd56a8e1" Name="Diagram1" ZoomLevel="74">
         <EntityTypeShape EntityType="StroyMaterialsModel.Categories" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
-        <EntityTypeShape EntityType="StroyMaterialsModel.Manufacturers" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="StroyMaterialsModel.Manufacturers" Width="1.5" PointX="0.5" PointY="4.625" IsExpanded="true" />
         <EntityTypeShape EntityType="StroyMaterialsModel.OrderItems" Width="1.5" PointX="5.25" PointY="2.25" IsExpanded="true" />
-        <EntityTypeShape EntityType="StroyMaterialsModel.Orders" Width="1.5" PointX="3" PointY="15" IsExpanded="true" />
-        <EntityTypeShape EntityType="StroyMaterialsModel.OrderStatuses" Width="1.5" PointX="0.75" PointY="13.125" IsExpanded="true" />
-        <EntityTypeShape EntityType="StroyMaterialsModel.PickupPoints" Width="1.5" PointX="0.75" PointY="15.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="StroyMaterialsModel.Orders" Width="1.5" PointX="11.625" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="StroyMaterialsModel.OrderStatuses" Width="1.5" PointX="4.75" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="StroyMaterialsModel.PickupPoints" Width="1.5" PointX="8" PointY="8.375" IsExpanded="true" />
         <EntityTypeShape EntityType="StroyMaterialsModel.Products" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
-        <EntityTypeShape EntityType="StroyMaterialsModel.Roles" Width="1.5" PointX="1.5" PointY="21.125" IsExpanded="true" />
-        <EntityTypeShape EntityType="StroyMaterialsModel.Suppliers" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
-        <EntityTypeShape EntityType="StroyMaterialsModel.Units" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
-        <EntityTypeShape EntityType="StroyMaterialsModel.Users" Width="1.5" PointX="0.75" PointY="17.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="StroyMaterialsModel.Roles" Width="1.5" PointX="13.5" PointY="10.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="StroyMaterialsModel.Suppliers" Width="1.5" PointX="0.5" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="StroyMaterialsModel.Units" Width="1.5" PointX="2.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="StroyMaterialsModel.Users" Width="1.5" PointX="11.375" PointY="9.75" IsExpanded="true" />
         <AssociationConnector Association="StroyMaterialsModel.FK_Products_Categories" ManuallyRouted="false" />
         <AssociationConnector Association="StroyMaterialsModel.FK_Products_Manufacturers" ManuallyRouted="false" />
         <AssociationConnector Association="StroyMaterialsModel.FK_OrderItems_Orders" ManuallyRouted="false" />
