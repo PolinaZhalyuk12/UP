@@ -69,16 +69,12 @@ namespace UP
 
         public static BitmapImage LoadImage(string relativePath)
         {
-            string fullPath = GetFullPath(PlaceholderPath);
-            if (!string.IsNullOrWhiteSpace(relativePath) && File.Exists(GetFullPath(relativePath)))
-            {
-                fullPath = GetFullPath(relativePath);
-            }
-
             var image = new BitmapImage();
             image.BeginInit();
+
+            image.UriSource = new Uri($"pack://application:,,,/Images/{relativePath}", UriKind.Absolute);
+
             image.CacheOption = BitmapCacheOption.OnLoad;
-            image.UriSource = new Uri(fullPath, UriKind.Absolute);
             image.EndInit();
             image.Freeze();
             return image;
