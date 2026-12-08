@@ -17,7 +17,8 @@ namespace UP
 {
     /// <summary>
     /// Логика взаимодействия для ProductsWindow.xaml
-    /// </summary>
+    /// </summary
+    /// 
     public partial class ProductsWindow : Window
     {
         private List<Products> allProducts;
