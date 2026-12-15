@@ -72,7 +72,7 @@
 
         <ListBox x:Name="ProductsList" Grid.Row="2" Margin="10" HorizontalContentAlignment="Stretch"
              BorderThickness="0" ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-             SelectionChanged="ProductsList_SelectionChanged">
+             SelectionChanged="ProductsList_SelectionChanged" d:ItemsSource="{d:SampleData ItemCount=5}">
             <ListBox.ItemTemplate>
                 <DataTemplate>
                     <Border Background="{Binding RowBackground}" BorderBrush="Black" BorderThickness="1" Padding="6">
