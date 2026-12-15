@@ -45,7 +45,7 @@ namespace UP
             {
                 if (this.Stock <= 0)
                 {
-                    return Brushes.LightGray;
+                    return Brushes.Gray;
                 }
                 if (this.Discount > 15)
                 {
